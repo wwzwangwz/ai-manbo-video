@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Manbo Video"
+  short_description: "Make HyperFrames videos with Manbo TTS."
+  default_prompt: "Create a short vertical video with Manbo TTS voiceover, synced captions, transitions, BGM, cover image, and rendered MP4."
